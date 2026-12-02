@@ -16,11 +16,11 @@ Route::get('/user', function (Request $request) {
 })->middleware('auth:sanctum');
 
 
-Route::post('/salvar_usuario', [UsuarioController::class, 'salvar_usuario']);
+Route::post('/salvar_usuarios', [UsuarioController::class, 'salvar_usuarios']);
 Route::get('/ver_usuario', [UsuarioController::class, 'ver_usuario']);
-Route::get('/listar_usuario', [UsuarioController::class, 'listar_usuario'])->middleware(LoginApiMiddleware::class);
-Route::put('/alterar_usuario', [UsuarioController::class, 'alterar_usuario'])->middleware(LoginApiMiddleware::class);
-Route::delete('/deletar_usuario', [UsuarioController::class, 'deletar_usuario'])->middleware(LoginApiMiddleware::class);
+Route::get('/listar_usuarios', [UsuarioController::class, 'listar_usuarios'])->middleware(LoginApiMiddleware::class);
+Route::put('/alterar_usuarios', [UsuarioController::class, 'alterar_usuarios'])->middleware(LoginApiMiddleware::class);
+Route::delete('/deletar_usuarios', [UsuarioController::class, 'deletar_usuarios'])->middleware(LoginApiMiddleware::class);
 
 Route::post('/salvar_chamado', [ChamadoController::class, 'salvar_chamado']);
 Route::get('/ver_chamado', [ChamadoController::class, 'ver_chamado']);
@@ -41,4 +41,4 @@ Route::put('/alterar_historico_chamado', [Historico_ChamadoController::class, 'a
 Route::delete('/deletar_historico_chamado', [Historico_ChamadoController::class, 'deletar_historico_chamado'])->middleware(LoginApiMiddleware::class);
 
 Route::post('/login', [UsuarioController::class, 'login']);
-Route::post('/logout', [UsuarioController::class, 'logout'])->middleware(LoginApiMiddleware::class);
+Route::post('/logout', [UsuarioController::class, 'logout'])->middleware(LoginApiMiddleware::class); 

@@ -14,14 +14,14 @@ class UsuarioController extends Controller
         return view('Usuario');
     }
 
-    public function salvar_usuario(Request $request)
+    public function salvar_usuarios(Request $request)
     {
 
         $request->validate([
             'nome' => 'required|string|max:255',
-            'email' => 'required|email|unique:usuarios,email',
+            'email' => 'required|email',
             'senha' => 'required|string',
-            'tipo' => 'required|string|in:admin,usuario',
+            'tipo' => 'required',
 
         ]);
 
@@ -59,14 +59,14 @@ class UsuarioController extends Controller
 
 
 
-    public function alterar_usuario(Request $request)
+    public function alterar_usuarios(Request $request)
     {
 
         $request->validate([
             'nome' => 'required|string|max:255',
-            'email' => 'required|email|unique:usuarios,email',
+            'email' => 'required|email',
             'senha' => 'required|string',
-            'tipo' => 'required|string|in:admin,usuario',
+            'tipo' => 'required',
 
         ]);
 

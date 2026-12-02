@@ -1,58 +1,63 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Projeto MPR – Manutenção Preventiva e Reparativa Escolar
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+## 📌 Sobre o Projeto
 
-## About Laravel
+O Projeto MPR é um sistema desenvolvido com o objetivo de facilitar o gerenciamento das manutenções escolares, permitindo identificar, registrar e acompanhar problemas na infraestrutura da instituição.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+A proposta é incentivar a manutenção preventiva, evitando que pequenos problemas se tornem grandes prejuízos, além de organizar os chamados de manutenção e facilitar a comunicação entre os responsáveis.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## 🎯 Objetivos
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+- Prevenir problemas na infraestrutura escolar.
+- Facilitar o registro de problemas e solicitações de manutenção.
+- Organizar e acompanhar os chamados.
+- Melhorar a conservação dos ambientes escolares.
+- Agilizar a resolução de problemas.
 
-## Learning Laravel
+## ⚙️ Funcionalidades
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+- Cadastro e gerenciamento de usuários.
+- Registro de chamados de manutenção.
+- Classificação por categorias e prioridades.
+- Identificação do local do problema.
+- Consulta dos chamados cadastrados.
+- Alteração do status dos chamados.
+- Exclusão de chamados.
+- Acompanhamento das manutenções realizadas.
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## 🛠️ Tecnologias Utilizadas
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+- **PHP:** linguagem principal do sistema.
+- **Laravel:** framework utilizado no desenvolvimento.
+- **MySQL:** gerenciamento do banco de dados.
+- **HTML:** estrutura das páginas.
+- **CSS:** estilização e aparência.
+- **JavaScript:** funcionalidades e interatividade.
 
-## Agentic Development
+## 🏫 Público-Alvo
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+O sistema é destinado à comunidade escolar, principalmente funcionários, administradores e responsáveis pela manutenção da instituição.
 
-```bash
-composer require laravel/boost --dev
+## 📋 Como Funciona
 
-php artisan boost:install
-```
+1. O usuário identifica um problema na escola.
+2. Registra um chamado informando o título, descrição, local e prioridade.
+3. O responsável pela manutenção consulta os chamados.
+4. O problema é analisado e recebe um status.
+5. Após a resolução, o chamado é atualizado.
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+## 🚀 Benefícios
 
-## Contributing
+- Redução de problemas estruturais.
+- Maior organização das manutenções.
+- Melhor aproveitamento dos recursos escolares.
+- Mais segurança para alunos e funcionários.
+- Facilidade no acompanhamento dos serviços.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## 👨‍💻 Desenvolvimento
 
-## Code of Conduct
+O Projeto MPR foi desenvolvido como um projeto acadêmico, com a finalidade de aplicar conhecimentos de desenvolvimento web, banco de dados, levantamento de requisitos e engenharia de software.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## 📄 Licença
 
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Este projeto possui finalidade educacional e acadêmica.\
